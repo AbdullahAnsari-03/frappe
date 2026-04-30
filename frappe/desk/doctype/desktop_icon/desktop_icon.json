@@ -145,9 +145,8 @@
   },
   {
    "fieldname": "bg_color",
-   "fieldtype": "Select",
-   "label": "Background Color",
-   "options": "gray\nblue"
+   "fieldtype": "Color",
+   "label": "Background Color"
   }
  ],
  "links": [],
