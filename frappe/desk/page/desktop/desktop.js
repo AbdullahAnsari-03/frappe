@@ -507,6 +507,15 @@ class DesktopPage {
 	}
 	setup_navbar() {
 		$(".sticky-top > .navbar").hide();
+
+		if (
+			frappe.boot.developer_mode &&
+			$(".dev-mode-pill").length === 0
+		) {
+			$(".navbar-home").append(`
+		<span class="dev-mode-pill">DEV MODE</span>
+	`);
+		}
 	}
 
 	setup_awesomebar() {
